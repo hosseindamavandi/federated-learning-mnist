@@ -1,0 +1,45 @@
+INFO:root:Epoch 1/10 - Train Loss: 0.1755, Val Loss: 0.0583, Val Accuracy: 0.9821
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 2/10 - Train Loss: 0.0664, Val Loss: 0.0522, Val Accuracy: 0.9851
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 3/10 - Train Loss: 0.0492, Val Loss: 0.0421, Val Accuracy: 0.9883
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 4/10 - Train Loss: 0.0398, Val Loss: 0.0419, Val Accuracy: 0.9882
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 5/10 - Train Loss: 0.0320, Val Loss: 0.0555, Val Accuracy: 0.9879
+INFO:root:Epoch 6/10 - Train Loss: 0.0289, Val Loss: 0.0374, Val Accuracy: 0.9895
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 7/10 - Train Loss: 0.0248, Val Loss: 0.0696, Val Accuracy: 0.9863
+INFO:root:Epoch 8/10 - Train Loss: 0.0228, Val Loss: 0.0436, Val Accuracy: 0.9902
+INFO:root:Epoch 9/10 - Train Loss: 0.0217, Val Loss: 0.0478, Val Accuracy: 0.9894
+INFO:root:Epoch 10/10 - Train Loss: 0.0186, Val Loss: 0.0517, Val Accuracy: 0.9895
+INFO:root:Test Loss: 0.0307, Test Accuracy: 0.9908
+INFO:root:Epoch 1/10 - Train Loss: 0.1559, Val Loss: 0.0557, Val Accuracy: 0.9827
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 2/10 - Train Loss: 0.0629, Val Loss: 0.0444, Val Accuracy: 0.9859
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 3/10 - Train Loss: 0.0472, Val Loss: 0.0445, Val Accuracy: 0.9872
+INFO:root:Epoch 4/10 - Train Loss: 0.0362, Val Loss: 0.0488, Val Accuracy: 0.9875
+INFO:root:Epoch 5/10 - Train Loss: 0.0332, Val Loss: 0.0585, Val Accuracy: 0.9864
+INFO:root:Epoch 6/10 - Train Loss: 0.0261, Val Loss: 0.0528, Val Accuracy: 0.9878
+INFO:root:Epoch 7/10 - Train Loss: 0.0245, Val Loss: 0.0507, Val Accuracy: 0.9862
+INFO:root:Epoch 8/10 - Train Loss: 0.0217, Val Loss: 0.0518, Val Accuracy: 0.9895
+INFO:root:Epoch 9/10 - Train Loss: 0.0202, Val Loss: 0.0389, Val Accuracy: 0.9914
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 10/10 - Train Loss: 0.0176, Val Loss: 0.0523, Val Accuracy: 0.9902
+INFO:root:Test Loss: 0.0311, Test Accuracy: 0.9921
+INFO:root:Epoch 1/10 - Train Loss: 0.1628, Val Loss: 0.0652, Val Accuracy: 0.9806
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 2/10 - Train Loss: 0.0650, Val Loss: 0.0574, Val Accuracy: 0.9822
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 3/10 - Train Loss: 0.0466, Val Loss: 0.0533, Val Accuracy: 0.9850
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 4/10 - Train Loss: 0.0380, Val Loss: 0.0549, Val Accuracy: 0.9862
+INFO:root:Epoch 5/10 - Train Loss: 0.0319, Val Loss: 0.0521, Val Accuracy: 0.9872
+INFO:root:Model saved: Validation loss improved
+INFO:root:Epoch 6/10 - Train Loss: 0.0270, Val Loss: 0.0568, Val Accuracy: 0.9862
+INFO:root:Epoch 7/10 - Train Loss: 0.0226, Val Loss: 0.0731, Val Accuracy: 0.9881
+INFO:root:Epoch 8/10 - Train Loss: 0.0241, Val Loss: 0.0596, Val Accuracy: 0.9878
+INFO:root:Epoch 9/10 - Train Loss: 0.0200, Val Loss: 0.0681, Val Accuracy: 0.9872
+INFO:root:Epoch 10/10 - Train Loss: 0.0207, Val Loss: 0.0714, Val Accuracy: 0.9878
+INFO:root:Test Loss: 0.0427, Test Accuracy: 0.9888
